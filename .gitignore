@@ -1,0 +1,10 @@
+# Derleme çıktıları
+*.dll
+*.so
+*.lib
+*.exp
+*.obj
+*.o
+*.exe
+
+__pycache__/
