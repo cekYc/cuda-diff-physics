@@ -113,3 +113,9 @@ with arena(num_bodies=3, max_pairs=16) as a:
 - Izgaranın hücreleri en büyük cisimden büyük olmak zorundadır. Boyutları çok farklı cisimler, özellikle zemin gibi dev bir kutu, çift aramayı yavaşlatır. Zemin ileride sonsuz düzlem olarak eklenecek.
 - Izgara eksen başına 1024 hücredir. Dışarıda kalan cisimler sınır hücrelerinde toplanır.
 - Dışbükey olmayan şekiller desteklenmez.
+
+## Lisans
+
+[PolyForm Strict 1.0.0](LICENSE). Kodu ticari olmayan amaçlarla indirip çalıştırabilir, inceleyebilir, eğitim ve araştırmada kullanabilirsin. Değiştirmek, ondan yeni bir şey türetmek, dağıtmak ya da ticari olarak kullanmak için yazılı izin gerekir.
+
+*Source-available for noncommercial use only. Modification, redistribution and commercial use require written permission.*
